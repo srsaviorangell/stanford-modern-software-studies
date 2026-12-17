@@ -64,10 +64,10 @@
 
 **Pronúncia:** STÂ-di lóg.
 
-- **December 17, 2026 — Course introduction and Week 1 vocabulary**
+- **[December 17, 2026 — Course introduction and Week 1 vocabulary](studies/2026-12-17.md)**
   - Tradução: 17 de dezembro de 2026 — Introdução ao curso e vocabulário da semana 1.
   - Pronúncia: di-SÉM-bâr se-vân-TÍNTH, TUÉN-ti TUÉN-ti SÍKS — kórs in-trâ-DÂK-shân ænd uík uân vô-KÉ-biu-lé-ri.
-  - Status: anotações a publicar.
+  - Status: anotações publicadas.
 
 ## Reference
 
